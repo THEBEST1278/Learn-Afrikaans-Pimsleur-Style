@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 826 recorded so far.
+For a woman: these are the forms a woman says. 0 of 858 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1016,3 +1016,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b15144ec78` | 'n Koffie. | uh KO-fee. | example for 'n: A coffee. |  |
 | `7d8b4a1bc2` | môre | MAW-ruh | name of ê, ô, ë (letter) |  |
 | `f40449b966` | middag | MUH-dakh | name of 1-2-3 (letter) |  |
+
+## Short texts
+
+| File name | Afrikaans | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `914d61e816` | oop | oohp | Signs in town: Open |  |
+| `3f68ad3fcc` | vandag toe | fan-DAKH too | Signs in town: Closed today |  |
+| `ea092410a2` | toilet | tooh-ee-LET | Signs in town: Toilet |  |
+| `cd67f5ce24` | apteek | ap-TEEHK | Signs in town: Pharmacy |  |
+| `3b80f8bee9` | hallo! my naam is Anna. | ha-LOOH! may nahm uhs A-nah. | Anna introduces herself: Hello! My name is Anna. |  |
+| `133a3d3431` | ek woon in Kaapstad. | ek voohn uhn KAHP-stat. | Anna introduces herself: I live in Cape Town. |  |
+| `1507a554b4` | ek is dertig, en ek is 'n onderwyser. | ek uhs DER-tuhkh, en ek uhs uh on-duhr-VAY-suhr. | Anna introduces herself: I'm thirty, and I'm a teacher. |  |
+| `f481ed01ba` | ek is getroud en ek het twee kinders. | ek uhs khuh-TROHT en ek het tweeh KUHN-duhrs. | Anna introduces herself: I'm married and I have two children. |  |
+| `ac787cb09e` | ek hou van musiek. | ek hoh fan mew-SEEK. | Anna introduces herself: I like music. |  |
+| `6208b80abb` | gaan asseblief na die mark. | khahn a-suh-BLEEF nah dee mark. | A shopping list: Please go to the market. |  |
+| `cd1d7c4237` | ons het brood, melk en eiers nodig. | ons het brooht, melk en AY-uhrs NOOH-duhkh. | A shopping list: We need bread, milk and eggs. |  |
+| `adc567b882` | en 'n kilogram tamaties. | en uh KEE-looh-khram tah-MAH-tees. | A shopping list: And a kilo of tomatoes. |  |
+| `c1e345e7cb` | moenie vis koop nie: dis te duur. | MOO-nee fuhs koohp nee: duhs teeh dewr. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `37fb4d9cb4` | dankie! sien jou vanaand. | DUNG-kee! seen yoh FAH-nahnt. | A shopping list: Thank you! See you this evening. |  |
+| `bdd277b99a` | hallo! ek is nou in Durban. | ha-LOOH! ek uhs noh uhn DUHR-bin. | A message from Durban: Hi! I'm in Durban now. |  |
+| `b4c406f88f` | dis my eerste keer hier, en dis pragtig. | duhs may EEHRS-tuh keehr heer, en duhs PRAKH-tuhkh. | A message from Durban: This is my first time here, and it's very beautiful. |  |
+| `12a19bfcce` | gister het ek na die museum gegaan. | KHUHS-tuhr het ek nah dee mew-SEEH-uhm khuh-KHAHN. | A message from Durban: Yesterday I went to the museum. |  |
+| `51e3f19007` | die kos is baie lekker, en dis goedkoop. | dee kos uhs BAH-yuh LE-kuhr, en duhs KHOOD-koohp. | A message from Durban: The food is very good, and it's cheap. |  |
+| `57b1a9b78d` | môre gaan dit reën, daarom bly ek in die hotel. | MAW-ruh khahn duht REEH-uhn, dah-ROM blay ek uhn dee hooh-TEL. | A message from Durban: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `0c54d6e067` | ek mis jou! | ek muhs yoh! | A message from Durban: I miss you! |  |
+| `dc28d12729` | hallo, my skat! hoe gaan dit vandag? | ha-LOOH, may skat! hoo khahn duht fan-DAKH? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `795efc53c9` | jou ma sê jy het koors. | yoh mah seh yay het koohrs. | A message from Grandma: Your mum says you have a fever. |  |
+| `f8163f4516` | drink tee en slaap baie. | druhnk teeh en slahp BAH-yuh. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `72cf4c9207` | moenie môre werk toe gaan nie. | MOO-nee MAW-ruh verk too khahn nee. | A message from Grandma: Don't go to work tomorrow. |  |
+| `1353d2bf0e` | ek bid vir jou. | ek buht fuhr yoh. | A message from Grandma: I'm praying for you. |  |
+| `0ec45e899e` | word gou gesond. mag God jou seën! | vort khoh khuh-SONT. makh khot yoh SEEH-uhn! | A message from Grandma: Get well soon. God bless you! |  |
+| `642b92eebb` | eendag het Elsa na die mark gegaan. | EEHN-dakh het EL-sah nah dee mark khuh-KHAHN. | The lost wallet: One day Elsa went to the market. |  |
+| `1880bdacc1` | skielik het sy gesê: "waar is my beursie?" | SKEE-luhk het say khuh-SEH: "vahr uhs may BEEHR-see?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `b5481d106f` | sy was baie bekommerd. | say vas BAH-yuh buh-KO-muhrt. | The lost wallet: She was very worried. |  |
+| `8aa7754aea` | 'n man het gesê: "is dit u beursie?" | uh man het khuh-SEH: "uhs duht ew BEEHR-see?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `80d9283eeb` | "ja! dankie!" het Elsa gesê. | "yah! DUNG-kee!" het EL-sah khuh-SEH. | The lost wallet: “Yes! Thank you!” said Elsa. |  |
+| `28f2591a79` | op die ou end was sy bly. "dank die Here!" | op dee oh ent vas say blay. "dank dee HEEH-ruh!" | The lost wallet: In the end she was happy. “Thank God!” |  |

@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 826 recorded so far.
+For a man: these are the forms a man says. 0 of 841 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1016,3 +1016,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b15144ec78` | 'n Koffie. | uh KO-fee. | example for 'n: A coffee. |  |
 | `7d8b4a1bc2` | môre | MAW-ruh | name of ê, ô, ë (letter) |  |
 | `f40449b966` | middag | MUH-dakh | name of 1-2-3 (letter) |  |
+
+## Short texts
+
+| File name | Afrikaans | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `914d61e816` | oop | oohp | Signs in town: Open |  |
+| `3f68ad3fcc` | vandag toe | fan-DAKH too | Signs in town: Closed today |  |
+| `ea092410a2` | toilet | tooh-ee-LET | Signs in town: Toilet |  |
+| `cd67f5ce24` | apteek | ap-TEEHK | Signs in town: Pharmacy |  |
+| `4277d8537e` | hallo! jammer, ek is laat. | ha-LOOH! YA-muhr, ek uhs laht. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `2f4b40a0e9` | dit reën baie. | duht REEH-uhn BAH-yuh. | A friend who's late: It's raining a lot. |  |
+| `afab2fb672` | ek is op die bus. | ek uhs op dee buhs. | A friend who's late: I'm on the bus. |  |
+| `61da8f5708` | oor tien minute is ek by die kafee. | oohr teen mee-NEW-tuh uhs ek bay dee ka-FEEH. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `95cee283b5` | ek is baie honger! sien jou later! | ek uhs BAH-yuh HONG-uhr! seen yoh LAH-tuhr! | A friend who's late: I'm very hungry! See you soon! |  |
+| `642b92eebb` | eendag het Elsa na die mark gegaan. | EEHN-dakh het EL-sah nah dee mark khuh-KHAHN. | The lost wallet: One day Elsa went to the market. |  |
+| `1880bdacc1` | skielik het sy gesê: "waar is my beursie?" | SKEE-luhk het say khuh-SEH: "vahr uhs may BEEHR-see?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `b5481d106f` | sy was baie bekommerd. | say vas BAH-yuh buh-KO-muhrt. | The lost wallet: She was very worried. |  |
+| `8aa7754aea` | 'n man het gesê: "is dit u beursie?" | uh man het khuh-SEH: "uhs duht ew BEEHR-see?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `80d9283eeb` | "ja! dankie!" het Elsa gesê. | "yah! DUNG-kee!" het EL-sah khuh-SEH. | The lost wallet: “Yes! Thank you!” said Elsa. |  |
+| `28f2591a79` | op die ou end was sy bly. "dank die Here!" | op dee oh ent vas say blay. "dank dee HEEH-ruh!" | The lost wallet: In the end she was happy. “Thank God!” |  |

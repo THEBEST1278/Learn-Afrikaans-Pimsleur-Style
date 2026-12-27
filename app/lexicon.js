@@ -666,3 +666,12 @@ return {
   "wys": L("show", ["show"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "eiers": { en: "eggs", match: ["eggs"] },
+  "koop": { en: "buy", match: ["buy"] },
+  "vanaand": { en: "this evening", match: ["this evening"] },
+  "skat": { en: "treasure; darling, dear", match: ["dear"] },
+  "gesê": { en: "said", match: ["said"] },
+});
